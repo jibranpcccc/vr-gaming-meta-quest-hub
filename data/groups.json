@@ -1,5 +1,24 @@
 [
   {
+    "id": "vr-gaming-meta-quest-modders-hub-reddit-20",
+    "title": "r/golang Backend Hub",
+    "platform": "Reddit",
+    "category": "Backend Engineering",
+    "memberCount": "250,000+ members",
+    "description": "Community for Go programmers covering microservices, concurrency patterns, standard library best practices, and tooling.",
+    "joinUrl": "https://www.reddit.com/r/golang/",
+    "tags": [
+      "golang",
+      "backend",
+      "concurrency",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "vr-gaming-meta-quest-modders-hub-telegram-19",
     "title": "Web Developers Network",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -549,24 +568,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "vr-gaming-meta-quest-modders-hub-reddit-20",
-    "title": "r/golang Backend Hub",
-    "platform": "Reddit",
-    "category": "Backend Engineering",
-    "memberCount": "250,000+ members",
-    "description": "Community for Go programmers covering microservices, concurrency patterns, standard library best practices, and tooling.",
-    "joinUrl": "https://www.reddit.com/r/golang/",
-    "tags": [
-      "golang",
-      "backend",
-      "concurrency",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "vr-gaming-meta-quest-modders-hub-discord-21",
