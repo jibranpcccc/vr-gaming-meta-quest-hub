@@ -4,10 +4,17 @@
     <title>VR Gaming &amp; Meta Quest Modders Hub</title>
     <link>https://vr-gaming-meta-quest-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 06:02:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:37:53 GMT</lastBuildDate>
     <atom:link href="https://vr-gaming-meta-quest-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: r/cpp High Performance Systems (Reddit)</title>
+      <link>https://www.reddit.com/r/cpp/</link>
+      <guid isPermaLink="false">https://vr-gaming-meta-quest-hub.vercel.app/#vr-gaming-meta-quest-modders-hub-reddit-24-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:37:53 GMT</pubDate>
+      <description>Newly verified community added to VR Gaming &amp; Meta Quest Modders Hub: Discussions on modern C++ (C++17/20/23), memory models, template metaprogramming, and graphics pipelines.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: TypeScript Community Discord (Discord)</title>
       <link>https://discord.gg/typescript</link>
       <guid isPermaLink="false">https://vr-gaming-meta-quest-hub.vercel.app/#vr-gaming-meta-quest-modders-hub-discord-23-2026-12-28</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://vr-gaming-meta-quest-hub.vercel.app/#vr-gaming-meta-quest-hub-forum-20260922-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 06:01:59 GMT</pubDate>
-      <description>Newly verified community added to VR Gaming &amp; Meta Quest Modders Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://vr-gaming-meta-quest-hub.vercel.app/#vr-gaming-meta-quest-hub-forum-20260922-1-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 06:47:48 GMT</pubDate>
       <description>Newly verified community added to VR Gaming &amp; Meta Quest Modders Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
