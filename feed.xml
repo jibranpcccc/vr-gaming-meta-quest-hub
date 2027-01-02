@@ -4,10 +4,17 @@
     <title>VR Gaming &amp; Meta Quest Modders Hub</title>
     <link>https://vr-gaming-meta-quest-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:51:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:52:06 GMT</lastBuildDate>
     <atom:link href="https://vr-gaming-meta-quest-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: Devcord Web Developers (Discord)</title>
+      <link>https://discord.gg/devcord</link>
+      <guid isPermaLink="false">https://vr-gaming-meta-quest-hub.vercel.app/#vr-gaming-meta-quest-modders-hub-discord-26-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:52:06 GMT</pubDate>
+      <description>Newly verified community added to VR Gaming &amp; Meta Quest Modders Hub: Friendly web development and programming community covering modern web stacks, design, and career growth.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/webdev Builders Hub (Reddit)</title>
       <link>https://www.reddit.com/r/webdev/</link>
       <guid isPermaLink="false">https://vr-gaming-meta-quest-hub.vercel.app/#vr-gaming-meta-quest-modders-hub-reddit-25-2026-12-31</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://vr-gaming-meta-quest-hub.vercel.app/#vr-gaming-meta-quest-modders-hub-reddit-2-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 06:03:54 GMT</pubDate>
       <description>Newly verified community added to VR Gaming &amp; Meta Quest Modders Hub: Showcases, geometry nodes breakdowns, shader networks, and animation renders created with Blender 3D.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/gamedev Developers Network (Reddit)</title>
-      <link>https://www.reddit.com/r/gamedev/</link>
-      <guid isPermaLink="false">https://vr-gaming-meta-quest-hub.vercel.app/#vr-gaming-meta-quest-modders-hub-reddit-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 07:23:23 GMT</pubDate>
-      <description>Newly verified community added to VR Gaming &amp; Meta Quest Modders Hub: The premier community for game designers, indie developers, gameplay programmers, and procedural artists.</description>
     </item>
   </channel>
 </rss>
